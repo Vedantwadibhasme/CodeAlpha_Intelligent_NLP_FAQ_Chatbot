@@ -1,0 +1,28 @@
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: #080e1b;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+button {
+  transition: background 0.2s, border-color 0.2s;
+}
+
+#root {
+  min-height: 100vh;
+}
